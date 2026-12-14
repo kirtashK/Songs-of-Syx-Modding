@@ -18,8 +18,8 @@ Vanilla arsenal feels a bit limited, this mod aims to expand it by adding the fo
 [img] https://i.imgur.com/W3vO081.png [/img]
 [/list]
 
-Note! Some of the infographics above are for V70 and are outdated for V71 (dont have time to change it at the moment), some stats have changed:
-Crossbows are weaker, closer to bows. They might be too weak now, or still be strong, feedback is welcome, barelly had time to test.
+Note! Some of the infographics above are for V70, some stats have changed for V71:
+Crossbows are weaker, closer to bows.
 Pikes' frontal defenses are all 2x.
 Metal spears are one handed and can be used with mounts unlike vanilla spear. All frontal defenses are 1.5x. Charge is increased by 1.25x.
 Heavy shield's frontal defenses for slash and pierce are 2x, blunt remains 6x. Offense skill is reduced by 15% instead of 5%. Movement speed is reduced by 15% instead of 10%.
@@ -41,7 +41,7 @@ Requires a new save, cant be removed from a save.
 
 [h3] Notes [/h3]
 
-All sprites for wooden club and wooden spear were donated by Bast, thank you! <3
+All sprites for wooden club and wooden spear were made and donated by Bast, thank you! <3
 
 If you find any bug or error, let me know.
 Any feedback is welcome, think a weapon is too strong or weak? Do tell me! Have fun and enjoy!
